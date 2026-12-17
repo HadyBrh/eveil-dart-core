@@ -1,0 +1,1842 @@
+[
+  {
+    "Id": "F4022DE4-A2C5-4743-BB83-623A12858279",
+    "Name": "Afar",
+    "Code": "aa",
+    "LongCode": "aa",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E8309B09-2D42-45DA-B9BF-7E78889C59EA",
+    "Name": "Abkhaz",
+    "Code": "ab",
+    "LongCode": "ab",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D830A6C3-0289-4D18-98D1-DACE041C9767",
+    "Name": "Avestan",
+    "Code": "ae",
+    "LongCode": "ae",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "1508916F-C9D7-42E5-96CD-4D2A946D67FB",
+    "Name": "Afrikaans",
+    "Code": "af",
+    "LongCode": "af",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "03E8D1EB-D1D9-40DA-ACFE-F7A61726F75E",
+    "Name": "Akan",
+    "Code": "ak",
+    "LongCode": "ak",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "6DE7919A-5C22-4638-8AEF-8963CFF97A51",
+    "Name": "Amharic",
+    "Code": "am",
+    "LongCode": "am",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "6CE4B21D-4A0F-4876-9ED7-6A3AE25CD2F1",
+    "Name": "Aragonese",
+    "Code": "an",
+    "LongCode": "an",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "9E5D41DB-C111-46B7-9B75-B4FE9E29CB15",
+    "Name": "Arabic",
+    "Code": "ar",
+    "LongCode": "ar",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "2FB579FB-E040-4048-959C-AAA2BBC7BC40",
+    "Name": "Assamese",
+    "Code": "as",
+    "LongCode": "as",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "0A6A403D-A074-4A87-BDE6-CF63AF81B171",
+    "Name": "Avaric",
+    "Code": "av",
+    "LongCode": "av",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "156AA4E7-19B5-4C52-A6D1-9C9C56B55174",
+    "Name": "Aymara",
+    "Code": "ay",
+    "LongCode": "ay",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "05153A53-DF25-4095-BBB3-156FDB445637",
+    "Name": "Azerbaijani",
+    "Code": "az",
+    "LongCode": "az",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8D5C6D29-EC56-4E31-95FB-8D7E8214F232",
+    "Name": "Bashkir",
+    "Code": "ba",
+    "LongCode": "ba",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "9A3DC46A-54F0-4799-87C9-EDA032822FD9",
+    "Name": "Belarusian",
+    "Code": "be",
+    "LongCode": "be",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8D402120-7111-4764-AF60-F02C663F5E4E",
+    "Name": "Bulgarian",
+    "Code": "bg",
+    "LongCode": "bg",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "19D5BF77-3F73-4882-9016-3797C05A32A9",
+    "Name": "Bihari",
+    "Code": "bh",
+    "LongCode": "bh",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "ABD6A46F-A4AC-4492-BA77-5FF4979839FD",
+    "Name": "Bislama",
+    "Code": "bi",
+    "LongCode": "bi",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E84B54DB-0FCF-4F9F-8BCE-534A403103AB",
+    "Name": "Bambara",
+    "Code": "bm",
+    "LongCode": "bm",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "4A6A2AF1-D104-4F7E-9399-0A633A5CFFA0",
+    "Name": "Bengali",
+    "Code": "bn",
+    "LongCode": "bn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "5D13FACF-C48B-44A8-850B-2790398008E0",
+    "Name": "Tibetan",
+    "Code": "bo",
+    "LongCode": "bo",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "78247038-3E90-4B72-83FB-DCA3588DD89A",
+    "Name": "Breton",
+    "Code": "br",
+    "LongCode": "br",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "7726BF6A-46E2-4266-85AC-7C3FB7D94595",
+    "Name": "Bosnian",
+    "Code": "bs",
+    "LongCode": "bs",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "986A0B91-A3DB-46F6-B79F-0E2561D79062",
+    "Name": "Catalan",
+    "Code": "ca",
+    "LongCode": "ca",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "37BA759B-7A83-4C0A-88BA-2A91106B8F7E",
+    "Name": "Chechen",
+    "Code": "ce",
+    "LongCode": "ce",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "307449EF-228F-46A1-986D-2D26D1D88CC0",
+    "Name": "Chamorro",
+    "Code": "ch",
+    "LongCode": "ch",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "12FD98FC-3717-4BDA-BC68-E9EB76E1FDC6",
+    "Name": "Corsican",
+    "Code": "co",
+    "LongCode": "co",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E68EAA41-2DF2-4CFE-A1F5-97B670B0744D",
+    "Name": "Cree",
+    "Code": "cr",
+    "LongCode": "cr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "F556CBB6-2A3D-40C3-A55E-80FBF166984B",
+    "Name": "Czech",
+    "Code": "cs",
+    "LongCode": "cs",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D4034026-A420-4C8B-909B-C90839DFF6D7",
+    "Name": "Church Slavic",
+    "Code": "cu",
+    "LongCode": "cu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "6AE5E40C-6CEA-47E0-ABE2-CBB927272422",
+    "Name": "Chuvash",
+    "Code": "cv",
+    "LongCode": "cv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "4955C994-F2A1-4DE4-A0C8-9260898AB1DA",
+    "Name": "Welsh",
+    "Code": "cy",
+    "LongCode": "cy",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "4DB4976C-BF29-4B93-9D7D-F15929CB7CD9",
+    "Name": "Danish",
+    "Code": "da",
+    "LongCode": "da",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "6E9BAF86-1667-490C-950C-11A194E6EA87",
+    "Name": "German",
+    "Code": "de",
+    "LongCode": "de",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8DBE5682-2816-45F0-B7FE-816F2F7D57C3",
+    "Name": "Divehi",
+    "Code": "dv",
+    "LongCode": "dv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "81B507A5-7069-4C81-ADC6-EED400B06F76",
+    "Name": "Dzongkha",
+    "Code": "dz",
+    "LongCode": "dz",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "1F5CADEB-17C0-4426-BCE4-ABB3B07DF2F7",
+    "Name": "Ewe",
+    "Code": "ee",
+    "LongCode": "ee",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "9A715C4F-C99C-4948-BEE4-C3B2F780498E",
+    "Name": "Greek",
+    "Code": "el",
+    "LongCode": "el",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "CE38C027-A8EC-41D7-AE37-A73971461135",
+    "Name": "English",
+    "Code": "en",
+    "LongCode": "en",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "40BBC654-CAFC-4419-9252-53B8B80BEC9A",
+    "Name": "Esperanto",
+    "Code": "eo",
+    "LongCode": "eo",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "2B02BD5A-A35C-4A6B-8E83-241B77C84D9E",
+    "Name": "Spanish",
+    "Code": "es",
+    "LongCode": "es",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "9B19897B-D388-457D-9403-ABDC9FE1195E",
+    "Name": "Estonian",
+    "Code": "et",
+    "LongCode": "et",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "C249C0D0-5392-4A8F-A5A1-AF9308B52D87",
+    "Name": "Basque",
+    "Code": "eu",
+    "LongCode": "eu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "CF40DBAB-D41F-425D-9E08-681836BD8638",
+    "Name": "Persian",
+    "Code": "fa",
+    "LongCode": "fa",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "2F977222-6545-4449-8857-F983809C180E",
+    "Name": "Fula",
+    "Code": "ff",
+    "LongCode": "ff",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "DC248707-D187-41BC-9B95-8762BDFDD0D8",
+    "Name": "Finnish",
+    "Code": "fi",
+    "LongCode": "fi",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D1A16205-B803-4C54-A349-70E0715DEB97",
+    "Name": "Fijian",
+    "Code": "fj",
+    "LongCode": "fj",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "2141021A-6594-487E-88FD-09CCA69E80CC",
+    "Name": "Faroese",
+    "Code": "fo",
+    "LongCode": "fo",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "42CD2FC5-8B66-45E5-8D44-6D86E6417252",
+    "Name": "French",
+    "Code": "fr",
+    "LongCode": "fr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "A290ABE3-3C1F-4817-AF2F-18FCCE47B69B",
+    "Name": "Western Frisian",
+    "Code": "fy",
+    "LongCode": "fy",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "045F8A42-27EE-4EB2-B11F-5D62722475BD",
+    "Name": "Irish",
+    "Code": "ga",
+    "LongCode": "ga",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "4A3E55C4-03D3-4C95-B617-8372B13BB6A7",
+    "Name": "Scottish Gaelic",
+    "Code": "gd",
+    "LongCode": "gd",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "BD9C2CFA-5DBE-4849-8013-A491EB4C4002",
+    "Name": "Galician",
+    "Code": "gl",
+    "LongCode": "gl",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "2C051E78-4114-470B-8CB5-630CA5159F48",
+    "Name": "Guaraní",
+    "Code": "gn",
+    "LongCode": "gn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E9807CC6-BA18-4F91-A306-DFA6DE7C604E",
+    "Name": "Gujarati",
+    "Code": "gu",
+    "LongCode": "gu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "B67A1F59-F5C2-4F22-8113-57888196C696",
+    "Name": "Manx",
+    "Code": "gv",
+    "LongCode": "gv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "A55AD764-E0CC-4376-A3FB-0E34E452CC24",
+    "Name": "Hausa",
+    "Code": "ha",
+    "LongCode": "ha",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "878EF075-87E7-4D4C-8243-0A722D79B861",
+    "Name": "Hebrew",
+    "Code": "he",
+    "LongCode": "he",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "C4C3823C-0D8B-4B93-9E4F-6043C6C13F59",
+    "Name": "Hindi",
+    "Code": "hi",
+    "LongCode": "hi",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "461C184B-D919-4D32-94B4-8004B190D570",
+    "Name": "Hiri Motu",
+    "Code": "ho",
+    "LongCode": "ho",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "707F8B4F-6464-44A1-A5DB-7D27B18A8FE5",
+    "Name": "Croatian",
+    "Code": "hr",
+    "LongCode": "hr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "3508D530-2079-4588-9F6C-F3B2CF94B73B",
+    "Name": "Haitian",
+    "Code": "ht",
+    "LongCode": "ht",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "F42DB9EC-E87D-485A-A1B6-7FAC11601079",
+    "Name": "Hungarian",
+    "Code": "hu",
+    "LongCode": "hu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "A00D9782-7332-4DDC-B3BF-8237D67179C1",
+    "Name": "Armenian",
+    "Code": "hy",
+    "LongCode": "hy",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "89996CDD-C337-453A-AED5-9012A88E7933",
+    "Name": "Herero",
+    "Code": "hz",
+    "LongCode": "hz",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "85CC3016-B153-4321-B7CD-DBDDB9A00376",
+    "Name": "Interlingua",
+    "Code": "ia",
+    "LongCode": "ia",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "35A67130-C228-4096-A34B-08F61A4D552B",
+    "Name": "Indonesian",
+    "Code": "id",
+    "LongCode": "id",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "706BF6B1-B55B-4760-A44E-03EDFBF5C469",
+    "Name": "Interlingue",
+    "Code": "ie",
+    "LongCode": "ie",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E63A041A-B2B0-4D78-A16E-DAADA3001A89",
+    "Name": "Igbo",
+    "Code": "ig",
+    "LongCode": "ig",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "45D3DB5B-2034-41F8-8C95-68531C14F5AF",
+    "Name": "Nuosu",
+    "Code": "ii",
+    "LongCode": "ii",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "47254DDF-C387-4321-9647-193EB12893E6",
+    "Name": "Inupiaq",
+    "Code": "ik",
+    "LongCode": "ik",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "C1D87C7C-18B1-43AC-93D3-6AAC62BE4480",
+    "Name": "Ido",
+    "Code": "io",
+    "LongCode": "io",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "9C55B671-F52F-4304-8441-F8FB712606BE",
+    "Name": "Icelandic",
+    "Code": "is",
+    "LongCode": "is",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D6B85522-B96E-4735-80B5-F7EBF870EDB7",
+    "Name": "Italian",
+    "Code": "it",
+    "LongCode": "it",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "BF24FA0D-8268-4E29-B82B-99AFB52945C3",
+    "Name": "Inuktitut",
+    "Code": "iu",
+    "LongCode": "iu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "AFE05F3A-2B3E-4926-9B6E-97F7EB441700",
+    "Name": "Japanese",
+    "Code": "ja",
+    "LongCode": "ja",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E3E2C7C2-D740-4A42-98D0-BDF618184C15",
+    "Name": "Javanese",
+    "Code": "jv",
+    "LongCode": "jv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "583FC446-8BE0-4E44-BA46-3723558782E2",
+    "Name": "Georgian",
+    "Code": "ka",
+    "LongCode": "ka",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "0CC65B49-3FE1-413F-97D3-8940A4E791B5",
+    "Name": "Kongo",
+    "Code": "kg",
+    "LongCode": "kg",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E6982404-67C4-4093-BAE3-348DC7F86C7D",
+    "Name": "Kikuyu",
+    "Code": "ki",
+    "LongCode": "ki",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D04746E3-EDE8-4922-BC0F-FA2EC198E857",
+    "Name": "Kuanyama",
+    "Code": "kj",
+    "LongCode": "kj",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "0F4D50A4-171E-4EC7-9820-93CF90C7CBDF",
+    "Name": "Kazakh",
+    "Code": "kk",
+    "LongCode": "kk",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "FC20EDC7-C9C4-4BDD-821E-F28811760809",
+    "Name": "Kalaallisut",
+    "Code": "kl",
+    "LongCode": "kl",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D5C22967-25CC-4207-B7A6-CDDA617B556C",
+    "Name": "Khmer",
+    "Code": "km",
+    "LongCode": "km",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "F47C6C9A-70E3-40DD-9909-7EE558D881AB",
+    "Name": "Kannada",
+    "Code": "kn",
+    "LongCode": "kn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "B7DA8A7B-DF6D-43B3-80DE-AD46A8FF3A79",
+    "Name": "Korean",
+    "Code": "ko",
+    "LongCode": "ko",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E2886A1A-99CF-4BE6-B283-EDE7360EE0F6",
+    "Name": "Kanuri",
+    "Code": "kr",
+    "LongCode": "kr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "95ED69BA-FA0A-4AC7-A10E-BECC9F5010E2",
+    "Name": "Kashmiri",
+    "Code": "ks",
+    "LongCode": "ks",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "CBFB9418-33E9-4F7F-A3BE-8887DE39FAEF",
+    "Name": "Kurdish",
+    "Code": "ku",
+    "LongCode": "ku",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "B63CAC5A-B0AC-4130-8212-0897938A2A27",
+    "Name": "Komi",
+    "Code": "kv",
+    "LongCode": "kv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "CBBC9AD4-3C2C-4501-931E-D308EEABB60C",
+    "Name": "Cornish",
+    "Code": "kw",
+    "LongCode": "kw",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "1E8AB897-4EFB-40E7-B837-860CBB3E9059",
+    "Name": "Kyrgyz",
+    "Code": "ky",
+    "LongCode": "ky",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "AB3B12B5-E00C-4E65-B246-D8750D58040A",
+    "Name": "Latin",
+    "Code": "la",
+    "LongCode": "la",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "95561EFB-602E-4E91-99F2-1CE28969DA8F",
+    "Name": "Luxembourgish",
+    "Code": "lb",
+    "LongCode": "lb",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "255423BE-BE26-4328-A240-0D776E23E3E3",
+    "Name": "Ganda",
+    "Code": "lg",
+    "LongCode": "lg",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "A1D947D7-955C-4490-8E20-6A7328E62089",
+    "Name": "Limburgish",
+    "Code": "li",
+    "LongCode": "li",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "58668204-F5D1-4AEA-B075-44D68519A8D1",
+    "Name": "Lingala",
+    "Code": "ln",
+    "LongCode": "ln",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "00B38C85-319D-43A4-84BB-8C973D131A0A",
+    "Name": "Lao",
+    "Code": "lo",
+    "LongCode": "lo",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D543EAEF-3866-4802-ADE9-A40604DB5322",
+    "Name": "Lithuanian",
+    "Code": "lt",
+    "LongCode": "lt",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "4F4E5B56-3EDC-44AC-AB6E-E35612179DA3",
+    "Name": "Luba-Katanga",
+    "Code": "lu",
+    "LongCode": "lu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8F13D06B-F979-4547-A89A-490D2312B389",
+    "Name": "Latvian",
+    "Code": "lv",
+    "LongCode": "lv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "5C57986D-3E5A-4295-BBBD-8BCE95AE2EA0",
+    "Name": "Malagasy",
+    "Code": "mg",
+    "LongCode": "mg",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8D761C6B-FE1F-4ACB-8DF9-1902466112A4",
+    "Name": "Marshallese",
+    "Code": "mh",
+    "LongCode": "mh",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "4E8043B3-5231-461A-BD29-CFA724D9F145",
+    "Name": "Māori",
+    "Code": "mi",
+    "LongCode": "mi",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "6AE7639B-D35C-4537-B30B-D97883620DDC",
+    "Name": "Macedonian",
+    "Code": "mk",
+    "LongCode": "mk",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "BA0CA047-9197-4C1B-B4F5-7FA67E8857A8",
+    "Name": "Malayalam",
+    "Code": "ml",
+    "LongCode": "ml",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8C38430E-220F-45DF-B0F2-9AC7897E783A",
+    "Name": "Mongolian",
+    "Code": "mn",
+    "LongCode": "mn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "F15FF660-60AF-41BA-9D81-0B744F4157FD",
+    "Name": "Marathi",
+    "Code": "mr",
+    "LongCode": "mr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "956ED931-4420-4034-B113-FC6BDD9C6686",
+    "Name": "Malay",
+    "Code": "ms",
+    "LongCode": "ms",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "FD7D9CD2-D7C1-4586-BA09-D547484060ED",
+    "Name": "Maltese",
+    "Code": "mt",
+    "LongCode": "mt",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "DDF94A89-7CB7-4148-9E4C-823408BDDFE8",
+    "Name": "Burmese",
+    "Code": "my",
+    "LongCode": "my",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "DA39788A-F484-4DF1-8DBF-66C628AC22A6",
+    "Name": "Nauru",
+    "Code": "na",
+    "LongCode": "na",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "056B61C4-F5E9-47C7-93CC-8F74D60933E3",
+    "Name": "Norwegian Bokmål",
+    "Code": "nb",
+    "LongCode": "nb",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8CBAC34A-2E41-4AE4-804A-1A0927265100",
+    "Name": "North Ndebele",
+    "Code": "nd",
+    "LongCode": "nd",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "92979B8A-EF91-48C9-B490-50E5B452F6EA",
+    "Name": "Nepali",
+    "Code": "ne",
+    "LongCode": "ne",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "624D3D90-D623-4B99-9B0C-9B047B8C4B24",
+    "Name": "Ndonga",
+    "Code": "ng",
+    "LongCode": "ng",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E514530B-14D1-4717-8DE7-82FD3F072BE9",
+    "Name": "Dutch",
+    "Code": "nl",
+    "LongCode": "nl",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "FDACDD3F-ECDC-4B53-AE54-70CEA1823E80",
+    "Name": "Norwegian Nynorsk",
+    "Code": "nn",
+    "LongCode": "nn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E6AEDDCF-6541-4A17-8675-795AE3FA0EE1",
+    "Name": "Norwegian",
+    "Code": "no",
+    "LongCode": "no",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "3C73A202-A024-4038-8746-41828652FEB3",
+    "Name": "South Ndebele",
+    "Code": "nr",
+    "LongCode": "nr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "795960C2-FDC3-4DE1-A62E-0D23F245D875",
+    "Name": "Navajo",
+    "Code": "nv",
+    "LongCode": "nv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "83C3A813-8308-41E2-868C-A0F3681DC8EE",
+    "Name": "Chichewa",
+    "Code": "ny",
+    "LongCode": "ny",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "BAEFB60B-83A9-4BC7-80F0-C4830D0836C7",
+    "Name": "Occitan",
+    "Code": "oc",
+    "LongCode": "oc",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "DFE14C1D-B813-42C2-BF90-2A4DE6C7E2B4",
+    "Name": "Ojibwe",
+    "Code": "oj",
+    "LongCode": "oj",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "3B966BB5-BDB6-43FA-A559-0DA3DB3CDDE5",
+    "Name": "Oromo",
+    "Code": "om",
+    "LongCode": "om",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "1914413A-BC00-48B2-BE10-86919D8A865A",
+    "Name": "Odia",
+    "Code": "or",
+    "LongCode": "or",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "9C707BCF-6C34-412B-A401-42A73DF9F2FD",
+    "Name": "Ossetian",
+    "Code": "os",
+    "LongCode": "os",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E92F1E21-BF0F-4894-992E-94E0D919FEC7",
+    "Name": "Punjabi",
+    "Code": "pa",
+    "LongCode": "pa",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "FC98397D-5755-4F18-8C52-C563997EADED",
+    "Name": "Pali",
+    "Code": "pi",
+    "LongCode": "pi",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "5AC4C8CD-283C-46F9-82E6-05002A41B36B",
+    "Name": "Polish",
+    "Code": "pl",
+    "LongCode": "pl",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "CA821038-D786-4552-974D-7B131105D184",
+    "Name": "Pashto",
+    "Code": "ps",
+    "LongCode": "ps",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "3E508C8C-3E40-4F8D-BA92-DAF7F36D9E52",
+    "Name": "Portuguese",
+    "Code": "pt",
+    "LongCode": "pt",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "283B76CE-BCE0-4E4D-AD5C-385CE6E4939C",
+    "Name": "Quechua",
+    "Code": "qu",
+    "LongCode": "qu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D025F593-1FFC-44EF-A2C4-A7088B2B8253",
+    "Name": "Romansh",
+    "Code": "rm",
+    "LongCode": "rm",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "4EAFCFE5-F41C-4A75-8074-1C737445B156",
+    "Name": "Rundi",
+    "Code": "rn",
+    "LongCode": "rn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "00C1B569-9931-4263-AE3A-5B778269EA2E",
+    "Name": "Romanian",
+    "Code": "ro",
+    "LongCode": "ro",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "21542DC7-91E2-486F-80B2-E22581329AD4",
+    "Name": "Russian",
+    "Code": "ru",
+    "LongCode": "ru",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "A3D53B78-5D97-43A8-BC6B-F114547B19ED",
+    "Name": "Kinyarwanda",
+    "Code": "rw",
+    "LongCode": "rw",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "13EDF90D-1FBC-470A-B113-F866018A812A",
+    "Name": "Sanskrit",
+    "Code": "sa",
+    "LongCode": "sa",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "37A512F0-4778-4C87-8B97-7A1014830434",
+    "Name": "Sardinian",
+    "Code": "sc",
+    "LongCode": "sc",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "FC3A5527-2106-4C45-BA34-082199D72451",
+    "Name": "Sindhi",
+    "Code": "sd",
+    "LongCode": "sd",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D89EEB88-DDE6-48D3-B514-6E9F9E1A9BBE",
+    "Name": "Northern Sami",
+    "Code": "se",
+    "LongCode": "se",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "96BE1A57-A7D6-46F6-B527-ADE3F0070F70",
+    "Name": "Sango",
+    "Code": "sg",
+    "LongCode": "sg",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "378A549B-5693-4717-A418-AE54049D39B0",
+    "Name": "Sinhala",
+    "Code": "si",
+    "LongCode": "si",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E95006B4-E5A4-4D42-84B9-F76D36EA6D52",
+    "Name": "Slovak",
+    "Code": "sk",
+    "LongCode": "sk",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "774907A9-890C-4275-B748-B472C749D63D",
+    "Name": "Slovenian",
+    "Code": "sl",
+    "LongCode": "sl",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D913E5F6-4C11-4F4F-A583-D38AE2F2880B",
+    "Name": "Samoan",
+    "Code": "sm",
+    "LongCode": "sm",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "8816A8D2-8CEA-4BCF-B2D2-E66CBC7FF616",
+    "Name": "Shona",
+    "Code": "sn",
+    "LongCode": "sn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "F094A037-A8C3-4C41-BFF4-600999974EBB",
+    "Name": "Somali",
+    "Code": "so",
+    "LongCode": "so",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "A0E005CE-76FA-45CF-A58B-0A3781E822B6",
+    "Name": "Albanian",
+    "Code": "sq",
+    "LongCode": "sq",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "DB0015F9-0B1A-40D8-8BDA-74935CFC7C90",
+    "Name": "Serbian",
+    "Code": "sr",
+    "LongCode": "sr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "A4515AB8-8479-4B2E-9B62-27C86A3272EF",
+    "Name": "Swati",
+    "Code": "ss",
+    "LongCode": "ss",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "5FB5A4D2-DBF4-4B4D-9BD5-0112C125E8C7",
+    "Name": "Southern Sotho",
+    "Code": "st",
+    "LongCode": "st",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "EAA17994-F700-41C4-8463-3DC46B8790FA",
+    "Name": "Sundanese",
+    "Code": "su",
+    "LongCode": "su",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "3807C60B-3EC0-4C5F-AACF-0D870C49E7E3",
+    "Name": "Swedish",
+    "Code": "sv",
+    "LongCode": "sv",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D5D06E9E-19D1-4F7F-A0E3-6C05EFA6C209",
+    "Name": "Swahili",
+    "Code": "sw",
+    "LongCode": "sw",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "BFC8C223-FF4A-4B21-ABCB-5F4F9F30B56E",
+    "Name": "Tamil",
+    "Code": "ta",
+    "LongCode": "ta",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "6A890417-D6E7-40C9-AD8D-83239BAABF96",
+    "Name": "Telugu",
+    "Code": "te",
+    "LongCode": "te",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "5F72B27E-FF85-43D2-92AF-9AE91C5A4986",
+    "Name": "Tajik",
+    "Code": "tg",
+    "LongCode": "tg",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E7EE66BD-9040-42B8-8B37-79E61ADFAA21",
+    "Name": "Thai",
+    "Code": "th",
+    "LongCode": "th",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "2981B8B0-46F1-416C-8525-0CC369A3FA70",
+    "Name": "Tigrinya",
+    "Code": "ti",
+    "LongCode": "ti",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "0DA9BD88-932C-418A-BB61-18DB3A1EA49E",
+    "Name": "Turkmen",
+    "Code": "tk",
+    "LongCode": "tk",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D1CF5DEB-D853-48F1-83A2-D6558EB2EFA6",
+    "Name": "Tagalog",
+    "Code": "tl",
+    "LongCode": "tl",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "5ED9A2B8-04EC-4B4C-9A85-B01091BC9382",
+    "Name": "Tswana",
+    "Code": "tn",
+    "LongCode": "tn",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "76E22CD2-B41F-42C4-9B5E-F855E9CEB549",
+    "Name": "Tongan",
+    "Code": "to",
+    "LongCode": "to",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "60AB7EED-437F-4355-B6D2-55C63A2E591D",
+    "Name": "Turkish",
+    "Code": "tr",
+    "LongCode": "tr",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "D5EE6446-8652-447B-A574-B93654E8304E",
+    "Name": "Tsonga",
+    "Code": "ts",
+    "LongCode": "ts",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "9BEA34B8-2D66-4816-A3F3-19473E8DED69",
+    "Name": "Tatar",
+    "Code": "tt",
+    "LongCode": "tt",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "EB198592-74C3-4B51-8240-D9FF85A6F9AF",
+    "Name": "Twi",
+    "Code": "tw",
+    "LongCode": "tw",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "08F9015F-79AB-4908-98F2-75014049B7C2",
+    "Name": "Tahitian",
+    "Code": "ty",
+    "LongCode": "ty",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "BD5B9667-5573-4748-A489-F111856FB2DB",
+    "Name": "Uyghur",
+    "Code": "ug",
+    "LongCode": "ug",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "0C85FAC2-2CCE-4AD0-AFB7-7A71981E777A",
+    "Name": "Ukrainian",
+    "Code": "uk",
+    "LongCode": "uk",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "1F8F4E4D-0A04-482B-B0B3-DB7B7579FE56",
+    "Name": "Urdu",
+    "Code": "ur",
+    "LongCode": "ur",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "031813A2-CC28-4C0F-A872-F28EE2C8ADEB",
+    "Name": "Uzbek",
+    "Code": "uz",
+    "LongCode": "uz",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "64C1F972-EF65-4AE0-90EF-6E21197B91AC",
+    "Name": "Venda",
+    "Code": "ve",
+    "LongCode": "ve",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "618CF345-2B3C-4893-A430-98848B206E08",
+    "Name": "Vietnamese",
+    "Code": "vi",
+    "LongCode": "vi",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "CFB731AD-19FB-436D-A4B3-449DABAE1F89",
+    "Name": "Volapük",
+    "Code": "vo",
+    "LongCode": "vo",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "BCBE50E0-3331-4059-AC9A-D5710E779BF1",
+    "Name": "Walloon",
+    "Code": "wa",
+    "LongCode": "wa",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "95668AA8-028C-4FA1-AA5E-7ECFD6776798",
+    "Name": "Wolof",
+    "Code": "wo",
+    "LongCode": "wo",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "3BB11D24-7ABE-4445-80AF-929DAC8005EE",
+    "Name": "Xhosa",
+    "Code": "xh",
+    "LongCode": "xh",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "835B3E58-FDF7-48AC-8BF9-04F6849D9BAB",
+    "Name": "Yiddish",
+    "Code": "yi",
+    "LongCode": "yi",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "5169E71B-0843-4912-95FF-21DD20A44C95",
+    "Name": "Yoruba",
+    "Code": "yo",
+    "LongCode": "yo",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "EDAD278B-AE68-4272-ADE1-758C55F7455A",
+    "Name": "Zhuang",
+    "Code": "za",
+    "LongCode": "za",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E9090998-F17E-42E0-A072-940C1AC4BE12",
+    "Name": "Chinese",
+    "Code": "zh",
+    "LongCode": "zh",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  },
+  {
+    "Id": "E2F75E98-6B43-4B89-AE1D-C14BFDCAE9A8",
+    "Name": "Zulu",
+    "Code": "zu",
+    "LongCode": "zu",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "DateCreated": "2025-01-01T00:00:00.0000000",
+    "DateUpdated": "2025-01-01T00:00:00.0000000"
+  }
+]

@@ -1,0 +1,6 @@
+@HyveReactApp.Server_HostAddress = http://localhost:5298
+
+GET {{HyveReactApp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,99 @@
+/* ============================================================================
+   Dashboard exports — Export button/menu, scheduled-reports drawer, e-mail preview.
+   ========================================================================== */
+
+/* ---- Export button (sits next to the range picker) ---- */
+.dash-export-btn {
+    height: 34px; display: inline-flex; align-items: center; gap: 6px; padding: 0 10px 0 12px; cursor: pointer;
+    border: 1px solid var(--app-border); border-radius: 8px; background: var(--app-surface); color: var(--app-text);
+    font: inherit; font-size: 13px; font-weight: 500; transition: background-color .12s, border-color .12s;
+}
+.dash-export-btn:hover { background: var(--app-surface-3); }
+.dash-export-btn:disabled { opacity: .7; cursor: progress; }
+.dash-export-btn svg { font-size: 15px; color: var(--app-text-2); }
+.dash-export-btn .dash-export-caret { font-size: 14px; color: var(--app-text-muted); }
+
+.rep-menu { min-width: 300px; border: 1px solid var(--app-border); }
+.rep-menu .MuiMenuItem-root { gap: 4px; padding: 10px 14px; align-items: flex-start; border-radius: 6px; margin: 0 4px; }
+.rep-menu .MuiMenuItem-root:hover, .rep-menu .MuiMenuItem-root.Mui-focusVisible { background: var(--app-surface-3); }
+.rep-menu .MuiListItemText-primary { font-size: 13.5px; font-weight: 500; }
+.rep-menu .MuiListItemText-secondary { font-size: 12px; color: var(--app-text-muted); }
+.rep-menu-icon { min-width: 0 !important; width: 30px; height: 30px; margin-inline-end: 10px; border-radius: 8px; display: grid !important; place-items: center; }
+.rep-menu-icon svg { font-size: 16px; }
+.rep-menu-icon.green { background: var(--tone-good-bg); color: var(--tone-good-fg); }
+.rep-menu-icon.blue { background: var(--tone-ok-bg); color: var(--tone-ok-fg); }
+
+/* ---- drawer ---- */
+.rep-drawer { width: min(440px, 100vw); }
+.rep-drawer .ui-drawer-head { height: auto; padding: 14px 16px; align-items: flex-start; }
+.rep-head-sub { font-size: 12.5px; color: var(--app-text-muted); margin-top: 2px; }
+.rep-body { padding: 16px; display: flex; flex-direction: column; gap: 14px; }
+.rep-new { align-self: stretch; }
+.rep-loading { display: grid; place-items: center; padding: 40px 0; }
+.rep-spacer { flex: 1; }
+
+.rep-empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 32px 12px; color: var(--app-text-muted); font-size: 13px; }
+.rep-empty b { color: var(--app-text); font-size: 14px; font-weight: 600; }
+.rep-empty-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--app-primary-soft); color: var(--app-primary); margin-bottom: 4px; }
+.rep-empty-icon svg { font-size: 20px; }
+
+/* report cards */
+.rep-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.rep-list > li { border: 1px solid var(--app-border); border-radius: 10px; padding: 12px 12px 6px 14px; background: var(--app-surface); transition: opacity .15s; }
+.rep-list > li.off .rep-main, .rep-list > li.off .rep-meta { opacity: .55; }
+.rep-top { display: flex; align-items: flex-start; gap: 8px; }
+.rep-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.rep-main b { font-size: 14px; font-weight: 600; color: var(--app-text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rep-main span { font-size: 12.5px; color: var(--app-text-2); margin-top: 1px; }
+.rep-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; font-size: 12px; color: var(--app-text-muted); }
+.rep-meta span { display: inline-flex; align-items: center; gap: 4px; }
+.rep-meta svg { font-size: 13px; }
+.rep-status { display: flex; align-items: flex-start; gap: 6px; margin-top: 8px; padding: 6px 8px; border-radius: 6px; font-size: 12px; line-height: 1.4; }
+.rep-status svg { font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+.rep-status.good { background: var(--tone-good-bg); color: var(--tone-good-fg); }
+.rep-status.bad { background: var(--tone-down-bg); color: var(--tone-down-fg); }
+.rep-actions { display: flex; align-items: center; gap: 2px; margin: 6px -6px 0; padding-top: 4px; border-top: 1px solid var(--app-border-2); }
+.rep-actions .MuiButton-root { font-size: 12.5px; color: var(--app-text-2); padding: 3px 8px; min-width: 0; }
+.rep-actions .MuiButton-startIcon svg { font-size: 14px; }
+.rep-del { color: var(--app-text-muted) !important; }
+.rep-del:hover { color: var(--tone-down-fg) !important; background: var(--tone-down-bg) !important; }
+
+/* form */
+.rep-form { gap: 16px; }
+.rep-field { display: flex; flex-direction: column; gap: 6px; }
+.rep-label { font-size: 13px; font-weight: 500; color: var(--app-text-2); }
+.rep-row { display: flex; gap: 12px; }
+.rep-choice { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.rep-choice button, .rep-days button {
+    border: 1px solid var(--app-border); background: var(--app-surface); color: var(--app-text); cursor: pointer; font: inherit;
+    border-radius: 8px; transition: border-color .12s, background-color .12s, box-shadow .12s;
+}
+.rep-choice button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 9px 10px; text-align: start; }
+.rep-choice button b { font-size: 13px; font-weight: 600; }
+.rep-choice button small { font-size: 11.5px; color: var(--app-text-muted); line-height: 1.3; }
+.rep-choice button:hover, .rep-days button:hover { border-color: var(--app-text-faint); }
+.rep-choice button.on, .rep-days button.on { border-color: var(--app-primary); background: var(--app-primary-soft); box-shadow: 0 0 0 1px var(--app-primary) inset; }
+.rep-choice button.on b, .rep-days button.on { color: var(--app-primary-soft-text); }
+.rep-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.rep-days button { height: 34px; font-size: 12.5px; font-weight: 500; padding: 0; }
+
+.rep-switches { border: 1px solid var(--app-border); border-radius: 10px; }
+.rep-switch { display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 14px; cursor: pointer; }
+.rep-switch + .rep-switch { border-top: 1px solid var(--app-border-2); }
+.rep-switch > div { flex: 1; display: flex; flex-direction: column; }
+.rep-switch > div > b { font-size: 13px; font-weight: 500; color: var(--app-text); }
+.rep-switch > div > span { font-size: 12px; color: var(--app-text-muted); }
+
+.rep-summary { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 10px; background: var(--app-surface-2); border: 1px solid var(--app-border-2); }
+.rep-summary > svg { font-size: 16px; color: var(--app-primary); margin-top: 2px; flex-shrink: 0; }
+.rep-summary > div { display: flex; flex-direction: column; }
+.rep-summary b { font-size: 13px; font-weight: 600; color: var(--app-text); }
+.rep-summary span { font-size: 12px; color: var(--app-text-muted); }
+
+.rep-error { display: flex; gap: 8px; align-items: center; padding: 8px 12px; border-radius: 8px; background: var(--tone-down-bg); color: var(--tone-down-fg); font-size: 13px; }
+.rep-error svg { flex-shrink: 0; }
+
+.rep-foot { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--app-border); background: var(--app-surface-2); }
+
+/* e-mail preview: the e-mail is designed on a light background, keep it light */
+.rep-preview-frame { display: block; width: 100%; height: min(70vh, 760px); border: 1px solid var(--app-border); border-radius: 8px; background: #f4f4f5; }

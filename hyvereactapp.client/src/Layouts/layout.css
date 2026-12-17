@@ -1,0 +1,169 @@
+/* ============================================================================
+   layout.css — app shell: sidebar, top bar, content area, command palette.
+   ========================================================================== */
+
+.shell {
+    --sb-w: 248px;
+    --sb-rail: 64px;
+    --tb-h: 56px;
+    display: flex; height: 100vh; width: 100%; overflow: hidden; background: var(--app-bg);
+}
+
+/* ---------------------------------------------------------------- sidebar */
+.sb {
+    width: var(--sb-w); flex-shrink: 0; height: 100vh;
+    display: flex; flex-direction: column;
+    background: var(--app-sidebar-bg); color: var(--app-sidebar-text);
+    border-inline-end: 1px solid var(--app-sidebar-border);
+    transition: width .18s ease;
+    overflow: hidden; position: relative; z-index: 5;
+}
+.sb.rail { width: var(--sb-rail); }
+.sb.mobile { width: min(280px, 86vw); height: 100%; border: 0; }
+.sb-drawer-paper { background: var(--app-sidebar-bg) !important; border: 0 !important; }
+
+.sb-brand {
+    height: var(--tb-h); flex-shrink: 0; display: flex; align-items: center; gap: 10px;
+    padding: 0 18px; border-bottom: 1px solid var(--app-sidebar-border);
+}
+.sb.rail .sb-brand { justify-content: center; padding: 0; }
+.sb-logo-link { display: flex; align-items: center; }
+.sb-logo { height: 52px; margin: 0 -8px; width: auto; max-width: 110px; object-fit: contain; filter: var(--app-sidebar-logo-filter); }
+.sb-logo.small { height: 40px; margin: 0; }
+.sb-brand-tag {
+    font-size: 11px; font-weight: 500; color: var(--app-sidebar-muted);
+    padding-inline-start: 10px; border-inline-start: 1px solid var(--app-sidebar-border); white-space: nowrap;
+}
+
+.sb-nav { flex: 1; overflow-y: auto; overflow-x: hidden; padding: 8px 10px 12px; scrollbar-width: thin; scrollbar-color: var(--app-sidebar-border) transparent; }
+.sb-nav::-webkit-scrollbar { width: 6px; }
+.sb-nav::-webkit-scrollbar-thumb { background: var(--app-sidebar-border); border-radius: 6px; }
+
+.sb-group { margin-bottom: 4px; }
+.sb-group-title {
+    font-size: 11px; font-weight: 500; color: var(--app-sidebar-muted);
+    padding: 14px 10px 4px; white-space: nowrap;
+}
+.sb-sep { height: 1px; background: var(--app-sidebar-border); margin: 8px 6px; }
+
+.sb-item {
+    position: relative; display: flex; align-items: center; gap: 10px; width: 100%;
+    height: 34px; padding: 0 10px; margin: 1px 0; border: 0; border-radius: 6px;
+    background: transparent; color: var(--app-sidebar-text) !important; text-decoration: none !important;
+    font: inherit; font-size: 13.5px; font-weight: 450; cursor: pointer; text-align: start; white-space: nowrap;
+    transition: background-color .12s, color .12s;
+}
+.sb-item:hover { background: var(--app-sidebar-hover); color: var(--app-sidebar-strong) !important; }
+.sb-item:focus-visible { outline: 2px solid var(--app-sidebar-indicator); outline-offset: -2px; }
+.sb-item.active {
+    background: var(--app-sidebar-active-bg); color: var(--app-sidebar-active-text) !important; font-weight: 550;
+}
+.sb-item.active::before {
+    content: ""; position: absolute; inset-inline-start: -10px; top: 8px; bottom: 8px; width: 2px;
+    border-radius: 0 2px 2px 0; background: var(--app-sidebar-indicator);
+}
+[dir="rtl"] .sb-item.active::before { border-radius: 2px 0 0 2px; }
+.sb-item.child-active { color: var(--app-sidebar-strong) !important; font-weight: 550; }
+.sb.rail .sb-item { justify-content: center; padding: 0; width: 40px; margin-inline: auto; }
+.sb.rail .sb-item.active::before { inset-inline-start: -12px; }
+.sb-icon { display: grid; place-items: center; flex-shrink: 0; width: 20px; color: var(--app-sidebar-icon); }
+.sb-item:hover .sb-icon, .sb-item.active .sb-icon, .sb-item.child-active .sb-icon { color: var(--app-sidebar-strong); }
+.sb-icon svg { font-size: 18px; }
+.sb-label { flex: 1; overflow: hidden; text-overflow: ellipsis; }
+.sb-caret { font-size: 16px !important; color: var(--app-sidebar-muted); transition: transform .15s; }
+.sb-caret.open { transform: rotate(180deg); }
+
+.sb-children { position: relative; padding-inline-start: 20px; margin: 1px 0 4px; }
+.sb-children::before { content: ""; position: absolute; inset-inline-start: 19px; top: 2px; bottom: 2px; width: 1px; background: var(--app-sidebar-border); }
+.sb-item.nested { height: 32px; font-size: 13px; padding-inline-start: 12px; }
+.sb-item.nested .sb-icon { display: none; }
+.sb-item.nested.active::before { inset-inline-start: -1px; top: 6px; bottom: 6px; }
+
+.sb-foot { flex-shrink: 0; padding: 8px 10px 10px; border-top: 1px solid var(--app-sidebar-border); }
+.sb-collapse { color: var(--app-sidebar-muted) !important; }
+.sb-user {
+    display: flex; align-items: center; gap: 10px; padding: 6px; margin-top: 4px; border-radius: 8px;
+    text-decoration: none !important; color: inherit !important; transition: background-color .12s;
+}
+.sb-user:hover { background: var(--app-sidebar-hover); }
+.sb-user.rail { justify-content: center; }
+.sb-avatar {
+    width: 30px !important; height: 30px !important; font-size: 12px !important; font-weight: 600 !important;
+    background: var(--app-surface-3) !important; color: var(--app-text-2) !important;
+    border: 1px solid var(--app-border);
+}
+.sb-user-name { font-size: 13px !important; font-weight: 550 !important; color: var(--app-sidebar-strong); line-height: 1.3 !important; }
+.sb-user-role { font-size: 11.5px !important; color: var(--app-sidebar-muted); line-height: 1.3 !important; }
+
+/* ---------------------------------------------------------------- main + top bar */
+.shell-main { flex: 1; min-width: 0; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+.tb {
+    height: var(--tb-h); flex-shrink: 0; display: flex; align-items: center; gap: 6px;
+    padding: 0 clamp(12px, 2.4vw, 28px);
+    background: var(--app-topbar-bg); backdrop-filter: saturate(180%) blur(8px);
+    border-bottom: 1px solid var(--app-border); position: relative; z-index: 4;
+}
+.tb-btn { width: 34px; height: 34px; color: var(--app-text-muted) !important; border-radius: 8px !important; }
+.tb-btn:hover { background: var(--app-surface-3) !important; color: var(--app-text) !important; }
+.tb-crumbs { display: flex; align-items: center; gap: 2px; min-width: 0; overflow: hidden; }
+.tb-crumb { font-size: 13px; color: var(--app-text-muted); white-space: nowrap; text-decoration: none; }
+a.tb-crumb:hover { color: var(--app-text); }
+.tb-crumb.current { color: var(--app-text); font-weight: 550; overflow: hidden; text-overflow: ellipsis; }
+.tb-crumb-sep { font-size: 15px !important; color: var(--app-text-faint); }
+.tb-spacer { flex: 1; }
+.tb-search {
+    display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 6px 0 10px; min-width: 260px; margin-inline-end: 6px;
+    border: 1px solid var(--app-border); border-radius: 8px; background: var(--app-surface-2);
+    color: var(--app-text-faint); font: inherit; font-size: 13px; cursor: pointer;
+    transition: border-color .12s, background-color .12s;
+}
+.tb-search:hover { border-color: var(--app-text-faint); background: var(--app-surface); }
+.tb-search-text { flex: 1; text-align: start; }
+.tb-swatch { width: 16px; height: 16px; border-radius: 4px; display: inline-block; border: 1px solid var(--app-border); }
+.tb .MuiAvatar-root { width: 30px !important; height: 30px !important; font-size: 12px !important; }
+
+@media (max-width: 1100px) {
+    .tb-search { min-width: 0; padding: 0 9px; }
+    .tb-search-text, .tb-search kbd { display: none; }
+}
+@media (max-width: 600px) {
+    .tb-crumbs .tb-crumb:not(.current), .tb-crumbs .tb-crumb-sep { display: none; }
+}
+
+.shell-content { flex: 1; min-height: 0; overflow-y: auto; }
+.shell-page {
+    padding: clamp(14px, 2.4vw, 28px) clamp(12px, 2.4vw, 28px) 40px;
+    max-width: 1680px; margin: 0 auto; box-sizing: border-box;
+    animation: ui-fade-in .15s ease both;
+}
+/* The dashboard lays out its own padding. */
+.shell-page > .dash { margin: calc(-1 * clamp(14px, 2.4vw, 28px)) calc(-1 * clamp(12px, 2.4vw, 28px)) -40px; max-width: none; }
+
+/* The shell owns page padding: legacy page roots that add their own `p:` padding drop it
+   (max-width centering is kept) so every page lines up on the same grid. */
+.shell-page > *:not(.dash) { padding: 0 !important; }
+
+/* ---------------------------------------------------------------- command palette */
+.cmdk .MuiDialog-container { align-items: flex-start; }
+.cmdk .MuiBackdrop-root { background: rgba(9, 9, 11, .4); }
+.cmdk-paper {
+    width: min(600px, calc(100vw - 24px)); margin: 12vh 0 0 !important; border-radius: 12px !important;
+    overflow: hidden; box-shadow: var(--app-shadow-xl) !important; border: 1px solid var(--app-border);
+}
+.cmdk-input { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--app-border); color: var(--app-text-faint); }
+.cmdk-input .MuiInputBase-input { font-size: 15px; color: var(--app-text); }
+.cmdk-list { max-height: min(420px, 55vh); overflow-y: auto; padding: 6px; }
+.cmdk-item {
+    width: 100%; display: flex; align-items: center; gap: 10px; padding: 7px 8px; border: 0; border-radius: 6px;
+    background: transparent; font: inherit; color: var(--app-text); cursor: pointer; text-align: start;
+}
+.cmdk-item.active { background: var(--app-surface-3); }
+.cmdk-icon { display: grid; place-items: center; flex-shrink: 0; width: 22px; color: var(--app-text-muted); }
+.cmdk-icon svg { font-size: 18px; }
+.cmdk-text { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 8px; }
+.cmdk-title { font-size: 13.5px; font-weight: 500; }
+.cmdk-trail { font-size: 12px; color: var(--app-text-faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cmdk-enter, .cmdk-go { font-size: 15px !important; color: var(--app-text-faint); }
+.cmdk-empty { padding: 28px; text-align: center; color: var(--app-text-muted); font-size: 13.5px; }
+.cmdk-foot { display: flex; gap: 16px; padding: 8px 14px; border-top: 1px solid var(--app-border); font-size: 12px; color: var(--app-text-muted); background: var(--app-surface-2); }
+.cmdk-foot kbd { margin-inline-end: 3px; }

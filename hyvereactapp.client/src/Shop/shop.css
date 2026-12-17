@@ -1,0 +1,77 @@
+/* ============================================================================
+   Shop styles (Tailwind).
+
+   The admin side uses Bootstrap + MUI, which have classes with the SAME names as
+   Tailwind (mt-3, p-4, border...) but different sizes. To keep the two apart,
+   every Tailwind class in the shop starts with "tw:"   →   tw:flex tw:mt-4 tw:hover:text-accent
+   Classes without "tw:" in shop files do nothing; admin pages never see "tw:" classes.
+
+   We also skip Tailwind's global reset ("preflight") — it would restyle the admin.
+   Instead, a small reset below applies only inside the shop (.shop-root).
+   ============================================================================ */
+
+/* source(none) + @source: only look for classes in the shop's own files (faster builds) */
+@import "tailwindcss/theme.css" prefix(tw);
+@import "tailwindcss/utilities.css" prefix(tw) source(none);
+@source "./";
+
+/* Brand colors and fonts → tw:bg-accent, tw:text-foreground, tw:font-serif ... */
+@theme {
+    --color-background: #faf6f0;
+    --color-foreground: #2b211b;
+    --color-accent: #5c3d2e;
+    --color-accent-muted: #cabca8;
+    --color-surface: #ffffff;
+    --color-sand: #efe6d8;          /* panels (story block, product photo backgrounds) */
+    --color-forest: #34432b;        /* footer — the green of the logo's tagline */
+    --color-cream: #f6efe3;         /* text on dark backgrounds */
+    --font-sans: "Geist", "IBM Plex Sans Arabic", Arial, Helvetica, sans-serif;
+    --font-serif: "Fraunces", "IBM Plex Sans Arabic", Georgia, serif;
+}
+
+/* ---------------------------------------------------------------- shop-only reset
+   ":where(.shop-root) h1" is exactly as strong as Bootstrap's "h1" and comes later, so it wins,
+   while any tw: class (stronger) still beats it. */
+:where(.shop-root) { font-family: "Geist", "IBM Plex Sans Arabic", Arial, Helvetica, sans-serif; line-height: 1.5; }
+:where(.shop-root) h1, :where(.shop-root) h2, :where(.shop-root) h3,
+:where(.shop-root) h4, :where(.shop-root) h5, :where(.shop-root) h6 {
+    margin: 0; font-size: inherit; font-weight: inherit; line-height: inherit; color: inherit;
+}
+:where(.shop-root) p, :where(.shop-root) dl, :where(.shop-root) dd,
+:where(.shop-root) figure, :where(.shop-root) blockquote { margin: 0; }
+:where(.shop-root) dt { font-weight: inherit; }
+:where(.shop-root) ol, :where(.shop-root) ul { margin: 0; padding: 0; }
+:where(.shop-root) a { color: inherit; text-decoration: inherit; }
+:where(.shop-root) img, :where(.shop-root) video { display: block; max-width: 100%; height: auto; }
+:where(.shop-root) button, :where(.shop-root) input, :where(.shop-root) select, :where(.shop-root) textarea {
+    font: inherit; color: inherit; background-color: transparent; border: 0 solid; border-radius: 0; padding: 0; margin: 0;
+}
+:where(.shop-root) button { cursor: pointer; }
+:where(.shop-root) button:disabled { cursor: default; }
+:where(.shop-root) legend { float: none; width: auto; padding: 0; margin: 0; font-size: inherit; line-height: inherit; }
+:where(.shop-root) summary { display: list-item; }
+
+/* ---------------------------------------------------------------- animations
+   @utility makes them usable as classes: tw:animate-page-in */
+@keyframes page-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes bump { 0% { transform: scale(1); } 40% { transform: scale(1.35); } 100% { transform: scale(1); } }
+@keyframes pulse-loading { 0%, 100% { opacity: .4; transform: scale(.94); } 50% { opacity: 1; transform: scale(1); } }
+@keyframes splash-logo { 0% { opacity: 0; transform: scale(.85); } 60% { opacity: 1; transform: scale(1.03); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes hero-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+@keyframes hero-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes splash-bar { from { width: 0%; } to { width: 100%; } }
+
+@utility animate-page-in { animation: page-in .4s ease-out both; }
+@utility animate-hero-zoom { animation: hero-zoom 2.4s cubic-bezier(.2,.7,.2,1) both; }
+@utility animate-hero-rise { animation: hero-rise .9s cubic-bezier(.2,.7,.2,1) both; }
+@utility animate-bump { animation: bump .35s ease-out; }
+@utility animate-pulse-loading { animation: pulse-loading 1.4s ease-in-out infinite; }
+@utility animate-splash-logo { animation: splash-logo .8s ease-out; }
+@utility animate-splash-bar { width: 0%; animation: splash-bar 1.3s ease-out forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+    .shop-root * { animation: none !important; transition: none !important; }
+}
+
+/* Arabic letters join together — spacing them out (the uppercase "tracking" look) breaks the words apart. */
+.shop-root[dir="rtl"] * { letter-spacing: 0 !important; }

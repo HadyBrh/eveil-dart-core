@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.9.12105.275 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HyveReactApp.Server", "HyveReactApp.Server\HyveReactApp.Server.csproj", "{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "hyvereactapp.client", "hyvereactapp.client\hyvereactapp.client.esproj", "{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Debug|x64.Build.0 = Debug|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Debug|x86.Build.0 = Debug|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Release|x64.ActiveCfg = Release|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Release|x64.Build.0 = Release|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Release|x86.ActiveCfg = Release|Any CPU
+		{B34FE65E-CD2B-47AD-8C73-3E96CEDFF4C0}.Release|x86.Build.0 = Release|Any CPU
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Debug|x64.ActiveCfg = Debug|x64
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Debug|x86.ActiveCfg = Debug|x86
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Release|x64.ActiveCfg = Release|x64
+		{11EA7E53-C5DF-4ED6-A447-45F6B230CC8E}.Release|x86.ActiveCfg = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C94CC66D-FC97-40D1-BE36-B39DD45C9D62}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,49 @@
+/* My addresses (customers) — Pages/DefaultPages/MyAccount/MyAddressesPage.jsx */
+.addr-grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.addr-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--app-surface);
+    border: 1px solid var(--app-border);
+    border-radius: var(--app-radius-lg);
+    transition: border-color .15s, box-shadow .15s;
+}
+.addr-card:hover { box-shadow: var(--app-shadow-lg); }
+.addr-card.is-default { border-color: color-mix(in srgb, var(--app-primary) 45%, var(--app-border)); }
+
+.addr-card-head { display: flex; align-items: center; gap: 10px; padding: 14px 16px 0; min-width: 0; }
+.addr-card-icon {
+    width: 30px; height: 30px; flex-shrink: 0; display: grid; place-items: center; border-radius: 8px;
+    background: var(--app-surface-3); color: var(--app-text-2);
+}
+.addr-card.is-default .addr-card-icon { background: var(--app-primary-soft); color: var(--app-primary-soft-text); }
+.addr-card-icon svg { width: 16px; height: 16px; }
+.addr-card-title {
+    flex: 1; min-width: 0; margin: 0; font-size: 14.5px; font-weight: 600; color: var(--app-text);
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.addr-badge {
+    display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0;
+    padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
+    background: var(--app-primary-soft); color: var(--app-primary-soft-text);
+}
+.addr-badge svg { width: 12px; height: 12px; }
+
+.addr-card-body { flex: 1; padding: 10px 16px 12px; display: grid; gap: 6px; align-content: start; }
+.addr-line { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--app-text-2); word-break: break-word; }
+.addr-meta { margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--app-text-muted); min-width: 0; }
+.addr-meta svg { width: 14px; height: 14px; flex-shrink: 0; color: var(--app-text-faint); }
+
+.addr-card-foot {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 6px 8px 6px 8px; border-top: 1px solid var(--app-border);
+}
+.addr-card-actions { display: inline-flex; gap: 2px; }
+.addr-card-actions .MuiIconButton-root svg { width: 16px; height: 16px; }
+.addr-card-actions .addr-delete:hover { background: var(--tone-down-bg); color: var(--tone-down-fg); }

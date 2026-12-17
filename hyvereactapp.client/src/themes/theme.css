@@ -1,0 +1,84 @@
+/*
+  theme.css — design-token contract + the built-in "default" theme.
+  ------------------------------------------------------------------
+  1. Every theme defines the SAME set of `--app-*` custom properties.
+  2. A theme is activated with `data-theme="<key>"` on <html> (AppWrapper + main.jsx).
+  3. All CSS consumes tokens via `var(--app-...)`; MUI is built from them at runtime.
+
+  Design direction: neutral zinc surfaces, a single accent, 1px borders instead
+  of shadows, 8px corners, compact type. Color is reserved for meaning (status).
+*/
+
+:root,
+:root[data-theme="default"] {
+    --app-mode: light;
+
+    /* Brand / accent */
+    --app-primary: #2563eb;
+    --app-primary-hover: #1d4ed8;
+    --app-primary-contrast: #ffffff;
+    --app-primary-soft: #eff4ff;
+    --app-primary-soft-text: #1d4ed8;
+    --app-secondary: #52525b;
+    --app-secondary-contrast: #ffffff;
+
+    /* Semantic */
+    --app-success: #16a34a;
+    --app-warning: #d97706;
+    --app-error: #dc2626;
+    --app-info: #2563eb;
+
+    /* Neutrals (zinc) */
+    --app-bg: #fafafa;
+    --app-surface: #ffffff;
+    --app-surface-2: #fafafa;
+    --app-surface-3: #f4f4f5;
+    --app-border: #e4e4e7;
+    --app-border-2: #f0f0f2;
+    --app-text: #18181b;
+    --app-text-2: #3f3f46;
+    --app-text-muted: #71717a;
+    --app-text-faint: #a1a1aa;
+
+    /* Sidebar (light) */
+    --app-sidebar-bg: #ffffff;
+    --app-sidebar-border: #e4e4e7;
+    --app-sidebar-text: #3f3f46;
+    --app-sidebar-strong: #18181b;
+    --app-sidebar-icon: #71717a;
+    --app-sidebar-muted: #a1a1aa;
+    --app-sidebar-hover: #f4f4f5;
+    --app-sidebar-active-bg: #f4f4f5;
+    --app-sidebar-active-text: #18181b;
+    --app-sidebar-indicator: var(--app-primary);
+    --app-sidebar-logo-filter: none;
+
+    /* Top bar */
+    --app-topbar-bg: rgba(255, 255, 255, .9);
+
+    /* Shape, depth & type */
+    --app-radius: 8px;
+    --app-radius-lg: 10px;
+    --app-shadow-sm: 0 1px 2px rgba(24, 24, 27, .04);
+    --app-shadow-md: 0 4px 12px rgba(24, 24, 27, .06);
+    --app-shadow-lg: 0 12px 32px rgba(24, 24, 27, .12);
+    --app-shadow-xl: 0 24px 64px rgba(24, 24, 27, .22);
+    --app-focus: 0 0 0 3px color-mix(in srgb, var(--app-primary) 18%, transparent);
+    --app-font: 'Inter', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --app-font-heading: var(--app-font);
+    --app-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+    /* Status tones (dot / background / text) */
+    --tone-good: #16a34a;   --tone-good-bg: #f0fdf4;   --tone-good-fg: #15803d;
+    --tone-ok: #2563eb;     --tone-ok-bg: #eff6ff;     --tone-ok-fg: #1d4ed8;
+    --tone-busy: #d97706;   --tone-busy-bg: #fffbeb;   --tone-busy-fg: #b45309;
+    --tone-paused: #7c3aed; --tone-paused-bg: #f5f3ff; --tone-paused-fg: #6d28d9;
+    --tone-down: #dc2626;   --tone-down-bg: #fef2f2;   --tone-down-fg: #b91c1c;
+    --tone-none: #a1a1aa;   --tone-none-bg: #f4f4f5;   --tone-none-fg: #52525b;
+}
+
+body {
+    background-color: var(--app-bg);
+    color: var(--app-text);
+    font-family: var(--app-font);
+}

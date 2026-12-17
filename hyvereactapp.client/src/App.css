@@ -1,0 +1,15 @@
+﻿/* Full-viewport canvas. The app is a sidebar dashboard, not a boxed marketing
+   page, so we drop the Vite starter's max-width / padding / centering that every
+   full-bleed screen (login, home, sidebar layout) previously had to break out of. */
+#root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    text-align: start;
+}
+
+th, td {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}

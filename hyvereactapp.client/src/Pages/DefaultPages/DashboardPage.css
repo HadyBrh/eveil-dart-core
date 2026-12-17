@@ -1,0 +1,236 @@
+/* ============================================================================
+   DashboardPage.css — admin analytics dashboard.
+   Quiet, data-first styling: bordered cards, neutral surfaces, one accent,
+   tabular numbers, no decorative motion. Every color is a theme token.
+   ========================================================================== */
+
+.dash {
+    --dash-gap: 16px;
+    --dash-radius: var(--app-radius-lg, 10px);
+    padding: clamp(16px, 2.4vw, 28px) clamp(12px, 2.4vw, 28px) 48px;
+    background: var(--app-bg);
+    box-sizing: border-box;
+    max-width: 1680px;
+    margin: 0 auto;
+}
+
+/* ---------------- header ---------------- */
+.dash-header {
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+    gap: 12px; margin-bottom: 20px;
+}
+.dash-title {
+    font-size: 20px; font-weight: 650; letter-spacing: -.01em; color: var(--app-text);
+    margin: 0; display: flex; align-items: center; gap: 10px; line-height: 1.3;
+}
+.dash-subtitle { color: var(--app-text-muted); font-size: 13px; margin-top: 4px; }
+.dash-live-pill {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 500;
+    padding: 2px 8px; border-radius: 6px; border: 1px solid var(--app-border);
+    color: var(--app-text-muted); background: var(--app-surface);
+}
+.dash-live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--tone-good); display: inline-block; }
+
+/* range segmented control */
+.dash-range {
+    display: inline-flex; padding: 2px; gap: 2px;
+    background: var(--app-surface); border: 1px solid var(--app-border); border-radius: 8px;
+}
+.dash-range button {
+    border: 0; background: transparent; font: inherit; font-size: 12.5px; font-weight: 500;
+    color: var(--app-text-muted); padding: 5px 10px; border-radius: 6px; cursor: pointer;
+    transition: background-color .12s, color .12s;
+}
+.dash-range button:hover { color: var(--app-text); background: var(--app-surface-3); }
+.dash-range button.active { background: var(--app-text); color: var(--app-surface); }
+.dash-refresh {
+    width: 34px; height: 34px; display: grid; place-items: center; cursor: pointer;
+    border: 1px solid var(--app-border); border-radius: 8px; background: var(--app-surface); color: var(--app-text-2);
+    transition: background-color .12s;
+}
+.dash-refresh:hover { background: var(--app-surface-3); }
+.dash-refresh.spinning svg { animation: dash-spin .8s linear infinite; }
+
+/* ---------------- grid ---------------- */
+.dash-grid { display: grid; gap: var(--dash-gap); margin-bottom: var(--dash-gap); }
+.dash-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.dash-counts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.dash-cols-2 { grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); }
+.dash-cols-3 { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+.dash-cols-attn { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
+
+@media (max-width: 1100px) { .dash-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dash-cols-attn { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .dash-kpis, .dash-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---------------- card ---------------- */
+.dash-card {
+    background: var(--app-surface); border: 1px solid var(--app-border); border-radius: var(--dash-radius);
+    padding: 16px 18px; min-width: 0;
+}
+.dash-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.dash-card-title { margin: 0; font-size: 14px; font-weight: 600; color: var(--app-text); }
+.dash-card-sub { font-size: 12.5px; color: var(--app-text-muted); margin-top: 2px; }
+
+/* ---------------- KPI ---------------- */
+.dash-kpi { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px; }
+.dash-kpi-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 20px; }
+.dash-kpi-label { font-size: 12.5px; font-weight: 500; color: var(--app-text-muted); }
+.dash-kpi-icon { color: var(--app-text-faint); display: grid; place-items: center; }
+.dash-kpi-icon svg { font-size: 18px; }
+.dash-kpi-value { font-size: 24px; font-weight: 650; letter-spacing: -.02em; color: var(--app-text); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.dash-kpi.danger .dash-kpi-value { color: var(--tone-down-fg); }
+.dash-kpi-caption { font-size: 11.5px; color: var(--app-text-faint); }
+
+.dash-delta {
+    display: inline-flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600;
+    padding: 1px 6px; border-radius: 6px; font-variant-numeric: tabular-nums;
+}
+.dash-delta.up { color: var(--tone-good-fg); background: var(--tone-good-bg); }
+.dash-delta.down { color: var(--tone-down-fg); background: var(--tone-down-bg); }
+.dash-delta.flat { color: var(--app-text-muted); background: var(--app-surface-3); }
+
+/* ---------------- count tiles ---------------- */
+.dash-count { display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
+.dash-count-dot { width: 8px; height: 8px; border-radius: 2px; flex-shrink: 0; background: var(--count-color, var(--app-text-faint)); }
+.dash-count-value { font-size: 18px; font-weight: 650; color: var(--app-text); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.dash-count-label { font-size: 12px; color: var(--app-text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dash-count.danger .dash-count-value { color: var(--tone-down-fg); }
+
+/* ---------------- legend / tooltip ---------------- */
+.dash-legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 12.5px; color: var(--app-text-2); }
+.dash-legend-item { display: inline-flex; align-items: center; gap: 7px; }
+.dash-legend-item b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--app-text); }
+.swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+.dash-tt {
+    background: var(--app-surface); border: 1px solid var(--app-border); border-radius: 8px;
+    box-shadow: var(--app-shadow-lg); padding: 8px 10px; font-size: 12.5px; min-width: 140px;
+}
+.dash-tt-label { font-weight: 600; margin-bottom: 4px; color: var(--app-text); }
+.dash-tt-row { display: flex; align-items: center; gap: 7px; color: var(--app-text-2); }
+.dash-tt-row b { margin-inline-start: auto; font-variant-numeric: tabular-nums; color: var(--app-text); }
+
+/* ---------------- leaderboards ---------------- */
+.dash-list { display: flex; flex-direction: column; }
+.dash-row { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--app-border-2); }
+.dash-row:last-child { border-bottom: 0; }
+.dash-rank {
+    width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; flex-shrink: 0;
+    font-size: 11.5px; font-weight: 600; color: var(--app-text-muted); background: var(--app-surface-3);
+}
+.dash-rank.top { color: var(--app-text); }
+.dash-row-main { flex: 1; min-width: 0; }
+.dash-row-name { font-size: 13.5px; font-weight: 500; color: var(--app-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dash-row-sub { font-size: 12px; color: var(--app-text-muted); }
+.dash-row-value { font-size: 13.5px; font-weight: 600; color: var(--app-text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dash-row-value.danger { color: var(--tone-down-fg); }
+.dash-bar { height: 4px; border-radius: 2px; background: var(--app-surface-3); margin-top: 6px; overflow: hidden; }
+.dash-bar > span { display: block; height: 100%; border-radius: inherit; background: var(--bar-color, var(--app-text-2)); transition: width .5s ease; }
+
+/* ---------------- tables ---------------- */
+.dash-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.dash-table th {
+    text-align: start; font-size: 12px; font-weight: 500; color: var(--app-text-muted);
+    padding: 0 10px 8px; border-bottom: 1px solid var(--app-border); white-space: nowrap;
+}
+.dash-table td { padding: 9px 10px; border-bottom: 1px solid var(--app-border-2); color: var(--app-text-2); vertical-align: middle; }
+.dash-table tr:last-child td { border-bottom: 0; }
+.dash-table tbody tr:hover td { background: var(--app-surface-2); }
+.dash-table th:first-child, .dash-table td:first-child { padding-inline-start: 0; }
+.dash-table th:last-child, .dash-table td:last-child { padding-inline-end: 0; }
+.dash-table .num { text-align: end; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--app-text); }
+.dash-table b { font-weight: 600; color: var(--app-text); }
+.dash-chip {
+    display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; white-space: nowrap;
+    padding: 1px 8px; border-radius: 6px; border: 1px solid var(--app-border); color: var(--app-text-2); background: var(--app-surface);
+}
+.dash-chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--chip-color, var(--app-text-faint)); }
+
+/* ---------------- activity feed ---------------- */
+.dash-feed { display: flex; flex-direction: column; }
+.dash-feed-item { display: flex; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--app-border-2); }
+.dash-feed-item:last-child { border-bottom: 0; }
+.dash-feed-dot {
+    width: 26px; height: 26px; border-radius: 6px; display: grid; place-items: center; flex-shrink: 0;
+    color: var(--app-text-muted); background: var(--app-surface-3); position: relative;
+}
+.dash-feed-dot::after {
+    content: ""; position: absolute; bottom: -1px; inset-inline-end: -1px; width: 7px; height: 7px;
+    border-radius: 50%; background: var(--feed-color, var(--app-text-faint)); border: 2px solid var(--app-surface);
+}
+.dash-feed-body { min-width: 0; }
+.dash-feed-title { font-size: 13px; color: var(--app-text-2); }
+.dash-feed-title b { font-weight: 600; color: var(--app-text); }
+.dash-feed-time { font-size: 12px; color: var(--app-text-muted); }
+
+/* ---------------- needs attention ---------------- */
+.dash-attn-count {
+    min-width: 22px; height: 22px; padding: 0 7px; border-radius: 6px; display: grid; place-items: center;
+    font-size: 12px; font-weight: 600; color: var(--app-text-2); background: var(--app-surface-3);
+}
+.dash-attn { display: flex; flex-direction: column; }
+.dash-attn-item {
+    --tone: var(--tone-ok);
+    display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 8px; margin: 0 -8px;
+    width: calc(100% + 16px); border: 0; border-bottom: 1px solid var(--app-border-2); border-radius: 0;
+    background: transparent; font: inherit; color: var(--app-text); text-align: start; cursor: pointer;
+    transition: background-color .12s;
+}
+.dash-attn-item:last-child { border-bottom: 0; }
+.dash-attn-item:hover { background: var(--app-surface-2); }
+.dash-attn-item.tone-warning { --tone: var(--tone-busy); }
+.dash-attn-item.tone-danger { --tone: var(--tone-down); }
+.dash-attn-icon { color: var(--app-text-muted); display: grid; place-items: center; flex-shrink: 0; position: relative; }
+.dash-attn-icon svg { font-size: 19px; }
+.dash-attn-text { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.35; }
+.dash-attn-text b { font-size: 13.5px; font-weight: 500; }
+.dash-attn-text small { font-size: 12px; color: var(--app-text-muted); }
+.dash-attn-value {
+    font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap;
+    display: inline-flex; align-items: center; gap: 6px; color: var(--app-text);
+}
+.dash-attn-value::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--tone); }
+.dash-attn-go { color: var(--app-text-faint); font-size: 18px !important; }
+[dir="rtl"] .dash-attn-go { transform: scaleX(-1); }
+.dash-allclear { display: flex; align-items: center; gap: 12px; padding: 8px 0; color: var(--app-text-muted); font-size: 13px; }
+.dash-allclear svg { font-size: 22px; color: var(--tone-good); }
+.dash-allclear b { color: var(--app-text); font-size: 13.5px; font-weight: 600; }
+
+/* ---------------- quick actions ---------------- */
+.dash-quick { display: grid; grid-template-columns: 1fr; gap: 6px; }
+.dash-quick-item {
+    display: flex; align-items: center; gap: 10px; padding: 9px 10px;
+    border: 1px solid var(--app-border); border-radius: 8px; background: var(--app-surface);
+    font: inherit; font-size: 13px; font-weight: 500; color: var(--app-text); cursor: pointer; text-align: start;
+    transition: background-color .12s, border-color .12s;
+}
+.dash-quick-item:hover { background: var(--app-surface-2); border-color: var(--app-text-faint); }
+.dash-quick-icon { color: var(--app-text-muted); display: grid; place-items: center; }
+.dash-quick-icon svg { font-size: 18px; }
+
+/* ---------------- empty / skeleton ---------------- */
+.dash-empty { padding: 28px 8px; text-align: center; font-size: 13px; color: var(--app-text-muted); }
+.dash-skel {
+    border-radius: var(--dash-radius); background: var(--app-surface-3);
+    animation: dash-skel 1.4s ease-in-out infinite;
+}
+@keyframes dash-skel { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+@keyframes dash-spin { to { transform: rotate(360deg); } }
+
+/* legacy hooks kept as no-ops */
+.dash-stagger > * { animation: none; }
+.dash-num-anim, .dash-typewriter { font-variant-numeric: tabular-nums; }
+.dash-caret { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+    .dash *, .dash *::before, .dash *::after { animation: none !important; transition: none !important; }
+}
+
+/* clickable leaderboard rows */
+.dash-row.clickable { cursor: pointer; border-radius: 6px; margin: 0 -8px; padding-inline: 8px; }
+.dash-row.clickable:hover { background: var(--app-surface-2); }
+
+/* KPI icons: a soft accent tile gives the cards a touch of colour without noise */
+.dash-kpi-icon { width: 30px; height: 30px; border-radius: 8px; background: var(--app-primary-soft); color: var(--app-primary); }
+.dash-kpi.danger .dash-kpi-icon { background: var(--tone-down-bg); color: var(--tone-down); }
+.dash-kpi-icon svg { font-size: 16px; }
+.dash-range button.active { background: var(--app-primary); color: var(--app-primary-contrast); }

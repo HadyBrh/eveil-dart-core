@@ -1,0 +1,79 @@
+﻿[
+  {
+    "Id": "3788660d-675d-46a2-bf93-4fc6af7bbb3e",
+    "Name": "Asia",
+    "Index": 0,
+    "DateCreated": "2020-04-20T01:00:00",
+    "DateUpdated": "2020-04-20T01:00:00",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "ExtraData": null,
+    "ChangeTracker": "AAAAAAACcLU="
+  },
+  {
+    "Id": "18e28d4c-15ae-4158-878f-5106dcb68bac",
+    "Name": "Oceania",
+    "Index": 3,
+    "DateCreated": "2020-04-20T01:00:00",
+    "DateUpdated": "2020-04-20T01:00:00",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "ExtraData": null,
+    "ChangeTracker": "AAAAAAACcLY="
+  },
+  {
+    "Id": "85383f96-fb63-465c-98f9-5ab46374bec1",
+    "Name": "Europe",
+    "Index": 1,
+    "DateCreated": "2020-04-20T01:00:00",
+    "DateUpdated": "2020-04-20T01:00:00",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "ExtraData": null,
+    "ChangeTracker": "AAAAAAACcLc="
+  },
+  {
+    "Id": "abc5bbfd-7923-45e6-aba8-76c8c5abb245",
+    "Name": "Americas",
+    "Index": 4,
+    "DateCreated": "2020-04-20T01:00:00",
+    "DateUpdated": "2020-04-20T01:00:00",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "ExtraData": null,
+    "ChangeTracker": "AAAAAAACcLg="
+  },
+  {
+    "Id": "e4eaac6a-2c24-4cba-bbd7-8b1c59bc23d9",
+    "Name": "Africa",
+    "Index": 2,
+    "DateCreated": "2020-04-20T01:00:00",
+    "DateUpdated": "2020-04-20T01:00:00",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "ExtraData": null,
+    "ChangeTracker": "AAAAAAACcLk="
+  },
+  {
+    "Id": "ff96afd7-354c-4a06-8802-e8132bbdcf91",
+    "Name": "",
+    "Index": 6,
+    "DateCreated": "2020-04-20T01:00:00",
+    "DateUpdated": "2020-04-20T01:00:00",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "ExtraData": null,
+    "ChangeTracker": "AAAAAAACcLo="
+  },
+  {
+    "Id": "7fa9ca14-d4c4-4bb8-9204-ecaebef5ab42",
+    "Name": "Polar",
+    "Index": 5,
+    "DateCreated": "2020-04-20T01:00:00",
+    "DateUpdated": "2020-04-20T01:00:00",
+    "IsDeleted": false,
+    "IsDisabled": false,
+    "ExtraData": null,
+    "ChangeTracker": "AAAAAAACcLs="
+  }
+]
